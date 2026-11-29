@@ -88,15 +88,9 @@
             ]
         },
         {
-            "pakku_id": "u9pREgDJAp7EJCQd",
+            "pakku_id": "WDANzEO9fvizzKO3",
             "pakku_links": [
-                "Vl962DNaqUmIWOHV",
-                "L3BozWhWbUrNmri1",
-                "hG6nbbSiFDyyE0Ij",
-                "gitWGmhZJaHX1YAS",
-                "6nmPRuCTNs4KSfxm",
-                "vFCmO0WWnYKiRDUe",
-                "nbv3xyrMbnG8LW3N"
+                "4FES5KiSEB1ho1ZT"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -112,7 +106,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "bbe-fabric-1.4.1+mc26.3-mod.jar",
+                    "file_name": "bbe-fabric-1.4.0+mc26.3-mod.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -120,18 +114,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/wORq9rW6/bbe-fabric-1.4.1+mc26.3-mod.jar",
-                    "id": "wORq9rW6",
+                    "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/FU2tstk7/bbe-fabric-1.4.0+mc26.3-mod.jar",
+                    "id": "FU2tstk7",
                     "parent_id": "ONZm0H7Y",
                     "hashes": {
-                        "sha512": "c3b5b92da1b7d1a45fe227dc03555c5a7d6fd722a6a0c7d834a8499205d5451a563f74a9f8bb12b3f0de0a2c7526b4b90cf2f9f3eb71537ef653fafaa30aeb1b",
-                        "sha1": "638253dbece7b4394bf3b8d44a4b9c62991bee42"
+                        "sha512": "061404c7a546fcf97b1e95c84be6538634ef8a64c38c50ab52413bc30eb3ca631d70469ec9a5ec6e701bbfbbd9779d65a3a70e359e80d8c36449ff2a2d286cab",
+                        "sha1": "ef6cb9b2a7c2074e35a5994953f773e043070df3"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 207610,
-                    "date_published": "2026-11-07T19:57:55.875509Z"
+                    "size": 207605,
+                    "date_published": "2026-10-16T02:33:56.246068Z"
                 }
             ]
         },
@@ -621,7 +615,8 @@
                 "gitWGmhZJaHX1YAS",
                 "6nmPRuCTNs4KSfxm",
                 "vFCmO0WWnYKiRDUe",
-                "nbv3xyrMbnG8LW3N"
+                "nbv3xyrMbnG8LW3N",
+                "4FES5KiSEB1ho1ZT"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -947,7 +942,7 @@
             ]
         },
         {
-            "pakku_id": "vpbDWJ6ZCHVQFNc4",
+            "pakku_id": "S0x5OrN7Ar0SDxRm",
             "pakku_links": [
                 "SgA3mI3fNf8SL5Nm"
             ],
@@ -965,7 +960,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "moreculling-fabric-26.3-1.9.2.jar",
+                    "file_name": "moreculling-fabric-26.3-1.9.1.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -974,18 +969,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar",
-                    "id": "loquqFkT",
+                    "url": "https://cdn.modrinth.com/data/51shyZVL/versions/5jIORlSK/moreculling-fabric-26.3-1.9.1.jar",
+                    "id": "5jIORlSK",
                     "parent_id": "51shyZVL",
                     "hashes": {
-                        "sha512": "af1671ac30eee64bed3ef5eb874e71944ad6c41a084119d8416954bfedd969cfc2a10ae5760054e2f99ff3ad0fd57751f5248b046a20c3d71e49c7edcc03ca8a",
-                        "sha1": "4acecf7b1414950c6eb853a8ff2820a7eb2b0069"
+                        "sha512": "93ae8cfe7b07391ca2966a86a60798fe7f37c2092545ed52a74d01a405b66cc5ecb236e303dc5c966a5d1ac20480e88c4f35b1d7b75a31c790a32bf58551a909",
+                        "sha1": "2c768b910eb1cb3fcb880bcacc7dbf9c0678ce06"
                     },
                     "required_dependencies": [
                         "9s6osm5g"
                     ],
-                    "size": 297119,
-                    "date_published": "2026-11-08T16:15:41.985761Z"
+                    "size": 297173,
+                    "date_published": "2026-11-01T19:48:17.048035Z"
                 }
             ]
         },
@@ -1144,7 +1139,7 @@
             ]
         },
         {
-            "pakku_id": "nbv3xyrMbnG8LW3N",
+            "pakku_id": "4FES5KiSEB1ho1ZT",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
@@ -1159,37 +1154,31 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-fabric-0.9.4-beta.2+mc26.3.jar",
+                    "file_name": "sodium-fabric-0.9.2+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/B2hHu7Uv/sodium-fabric-0.9.4-beta.2+mc26.3.jar",
-                    "id": "B2hHu7Uv",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2+mc26.3.jar",
+                    "id": "bAZQdGpg",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "cddda6106e8bffe38497b8da399d21f5d698e339a4485bc80147ccd94db74eb711106ee82e2483947d3343c835597f20d58088433fffc98acc15ce6b6beb3ad7",
-                        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81"
+                        "sha512": "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93",
+                        "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
                     },
                     "required_dependencies": [],
-                    "size": 1917754,
-                    "date_published": "2026-11-24T21:29:14.594070Z"
+                    "size": 1908068,
+                    "date_published": "2026-09-15T15:57:23.369305Z"
                 }
             ]
         },
         {
-            "pakku_id": "XIsFZt9HdTCgQEf5",
+            "pakku_id": "w1mgjEne4uc2zlBY",
             "pakku_links": [
-                "Vl962DNaqUmIWOHV",
-                "L3BozWhWbUrNmri1",
-                "hG6nbbSiFDyyE0Ij",
-                "gitWGmhZJaHX1YAS",
-                "6nmPRuCTNs4KSfxm",
-                "vFCmO0WWnYKiRDUe",
-                "nbv3xyrMbnG8LW3N"
+                "4FES5KiSEB1ho1ZT"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -1205,26 +1194,26 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
+                    "file_name": "sodium-extra-fabric-0.9.5+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/9bFF8JOV/sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
-                    "id": "9bFF8JOV",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/fs5l9Q1U/sodium-extra-fabric-0.9.5+mc26.3.jar",
+                    "id": "fs5l9Q1U",
                     "parent_id": "PtjYWJkn",
                     "hashes": {
-                        "sha512": "4e30a617603c9ca321f1913d7658890ab6096fd034777be2a4c7ab5c26fc9c4b2f6a7601dbc283b05a88f6484a694fd88a11c0360c220410bbb625a0034ec053",
-                        "sha1": "36559611e726a886aa4391c922cbc609d0935bdd"
+                        "sha512": "785632a8e0081a207124ad72f0862216902b89f40d4133d91b9f9553c0fe345478685630505eaba2fd6e49fdcc388414dd1ad9694cd15a0c29a8fbe0bec8d022",
+                        "sha1": "f0201a1b67f3405de7152fec484228db45dcbece"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 483062,
-                    "date_published": "2026-11-24T23:46:29.988914Z"
+                    "size": 481973,
+                    "date_published": "2026-10-25T16:42:30.301846Z"
                 }
             ]
         },
@@ -1688,7 +1677,8 @@
             "pakku_links": [
                 "vFCmO0WWnYKiRDUe",
                 "yLSfRN69vcd1WJm9",
-                "nbv3xyrMbnG8LW3N"
+                "nbv3xyrMbnG8LW3N",
+                "4FES5KiSEB1ho1ZT"
             ],
             "type": "MOD",
             "side": "CLIENT",
