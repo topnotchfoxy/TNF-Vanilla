@@ -151,7 +151,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "betterstats-5.8.0+fn-26.3.jar",
+                    "file_name": "betterstats-5.9.0+fn-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -160,18 +160,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/n6PXGAoM/versions/GSF3fkG9/betterstats-5.8.0+fn-26.3.jar",
-                    "id": "GSF3fkG9",
+                    "url": "https://cdn.modrinth.com/data/n6PXGAoM/versions/9klmjAbK/betterstats-5.9.0+fn-26.3.jar",
+                    "id": "9klmjAbK",
                     "parent_id": "n6PXGAoM",
                     "hashes": {
-                        "sha512": "f4352c27f3c60e0bd93d5f3bb7ab2d7078164332933fe1d03cec4e8b795cc484458fbe4651eda10aade89dc20226beaf27d935d891b3f3e648fc07e44fee68ab",
-                        "sha1": "5a2f06f60a24c3c89de38824dcb8c263eff11ef2"
+                        "sha512": "ef81dcf6ffb9b50fe953fc95c122d5373e310a279ee78f2ad53dd5c790720705d32a1120cdaedb0813f8af44978b37f8385e8f89cf73e8d05bce5d14c9d75d7a",
+                        "sha1": "0f2beb05816cdbd4a4b092c057d192b899d5ce22"
                     },
                     "required_dependencies": [
                         "Eldc1g37"
                     ],
-                    "size": 423129,
-                    "date_published": "2026-10-24T14:47:28.758154Z"
+                    "size": 426929,
+                    "date_published": "2026-11-20T13:12:20.034790Z"
                 }
             ]
         },
@@ -272,7 +272,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cloth-config-fabric-26.3.159.jar",
+                    "file_name": "cloth-config-fabric-26.3.161.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -280,16 +280,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/fg2uyxOW/cloth-config-fabric-26.3.159.jar",
-                    "id": "fg2uyxOW",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
+                    "id": "x10ElkQ0",
                     "parent_id": "9s6osm5g",
                     "hashes": {
-                        "sha512": "8924e19d41845096724fa10f3717bc51964a0edbbbcad0ff1e6c6187a398b08f356e49579a657c2dc44a7f92e3850771f3ca70bf8c1f654de60425163b91dbb1",
-                        "sha1": "9a5cce069380a2047250831dcb19f4ef1b15872d"
+                        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
+                        "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a"
                     },
                     "required_dependencies": [],
-                    "size": 1135009,
-                    "date_published": "2026-09-23T07:00:48.136714Z"
+                    "size": 1135028,
+                    "date_published": "2026-11-25T09:37:28.914643Z"
                 }
             ]
         },
@@ -309,7 +309,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "c2me-fabric-mc26.3-0.4.2-alpha.0.116.jar",
+                    "file_name": "c2me-fabric-mc26.3-0.4.2-alpha.0.126.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -317,16 +317,16 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/aOP6eqZA/c2me-fabric-mc26.3-0.4.2-alpha.0.116.jar",
-                    "id": "aOP6eqZA",
+                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/uJXIGMNg/c2me-fabric-mc26.3-0.4.2-alpha.0.126.jar",
+                    "id": "uJXIGMNg",
                     "parent_id": "VSNURh3q",
                     "hashes": {
-                        "sha512": "5db513d05f909d7b09d035b40f0d31945ec8911f4d7b75fa258bb6e6338761b8847c9d1804d40b647e1781cfc143ff7dd0e0a4389f19ec46e031be7bbb7b5052",
-                        "sha1": "a1a40e938200dea3872a18bf5f46bad9bfab5c65"
+                        "sha512": "7667ed154f2115ea8076e0a25c5850f8224c4cbe0e899f236f1cc0528a772fdb9bd0c870f065af973fcfe39ddcb1f90464cdf1ad9e2c84a30e7e5e08e730fec5",
+                        "sha1": "de15fbe4ca4357271d07771f0d31507702d0ce27"
                     },
                     "required_dependencies": [],
-                    "size": 4219731,
-                    "date_published": "2026-11-05T06:53:02.474736Z"
+                    "size": 4706917,
+                    "date_published": "2026-11-25T17:28:43.541355Z"
                 }
             ]
         },
@@ -391,7 +391,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entityculling-fabric-1.11.3-mc26.3.jar",
+                    "file_name": "entityculling-fabric-1.12.2-mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -399,18 +399,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/X1g3VhTx/entityculling-fabric-1.11.3-mc26.3.jar",
-                    "id": "X1g3VhTx",
+                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar",
+                    "id": "42iHT1ru",
                     "parent_id": "NNAgCjsB",
                     "hashes": {
-                        "sha512": "b6209bb62d72376d3fd284da137ec93a6dd38ebe5fd38ab9190deeade68b5b7f4bf915f4abcb4a807afe18cb9f0b59e11be789d46df6f0e6f64388ed2edc284d",
-                        "sha1": "45f47f7a067f5efd733a32767dc3d1d770678b2a"
+                        "sha512": "501bd756285ebbd887a63d57c4680da5d7b21877b07928ed6cbd33c354ecb7a288f1d62d60d83e6b7ffb22406ee3b1b53ec874a05f0daba790392fbf0a5c7d0c",
+                        "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1508547,
-                    "date_published": "2026-10-08T16:52:21.200337Z"
+                    "size": 1522839,
+                    "date_published": "2026-11-22T14:40:15.315447Z"
                 }
             ]
         },
@@ -430,24 +430,24 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fabric-api-0.165.2+26.3.jar",
+                    "file_name": "fabric-api-0.167.0+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nJlcvFfj/fabric-api-0.165.2+26.3.jar",
-                    "id": "nJlcvFfj",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/lPHkrIVF/fabric-api-0.167.0+26.3.jar",
+                    "id": "lPHkrIVF",
                     "parent_id": "P7dR8mSH",
                     "hashes": {
-                        "sha512": "21ce87863ed73c4c871e072f13c5a7b00bd148a098c5064a5f381479d1ddd7c54b0f40ef7d17ce2ae5712deb647c5fcaf12cb72fb663fe8d958188e870b33de0",
-                        "sha1": "2e364989e3f6efb97e1dbd12d80d835c7ab8c26c"
+                        "sha512": "c01532a9a46ae90f83fb57de265e884bbb46106a844e6d9db21d08d1713f360e0a987255d5d965697465fe3910798af6c5dcf64ed3d34e85064ca41b7bff3d20",
+                        "sha1": "5784ccebbac7ad1729da9c4f7207d2f2e96e73ee"
                     },
                     "required_dependencies": [],
-                    "size": 1779306,
-                    "date_published": "2026-11-03T09:28:14.677569Z"
+                    "size": 1849354,
+                    "date_published": "2026-11-23T13:33:17.838071Z"
                 }
             ]
         },
@@ -509,7 +509,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "zfastnoise-1.1.2+26.3.jar",
+                    "file_name": "zfastnoise-1.1.3+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -518,18 +518,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/OnlVIpq5/versions/71NgK90F/zfastnoise-1.1.2+26.3.jar",
-                    "id": "71NgK90F",
+                    "url": "https://cdn.modrinth.com/data/OnlVIpq5/versions/spz6mS8r/zfastnoise-1.1.3+26.3.jar",
+                    "id": "spz6mS8r",
                     "parent_id": "OnlVIpq5",
                     "hashes": {
-                        "sha512": "fc64a40626b2e76d7fe56ddd7c9d81761819750cb12f9c5229273fd046d04936f299ebe2a4ff7bcb11345903ea7d413079eab49f29dfb1ff41a441775f7c1c7f",
-                        "sha1": "e8a325192fbe976e04795f45d7062f1241648a5e"
+                        "sha512": "5c92f6b9f8683e443439db672455ea5be5044eef725f156b4c5e1b73c4cd955271abe96baed8c32b0d1a74cd96072ae74777cf8e498862aa322a47aa8d3ff722",
+                        "sha1": "6952f99e597dfc670bd35fde4d3e85dc1638bbfa"
                     },
                     "required_dependencies": [
                         "4qmvXRB9"
                     ],
-                    "size": 45725,
-                    "date_published": "2026-10-30T06:16:07.447684Z"
+                    "size": 47956,
+                    "date_published": "2026-11-13T06:10:12.100056Z"
                 }
             ]
         },
@@ -801,7 +801,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "lithium-fabric-0.26.3+mc26.3.jar",
+                    "file_name": "lithium-fabric-0.26.4+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -810,16 +810,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/fWv5bnZk/lithium-fabric-0.26.3+mc26.3.jar",
-                    "id": "fWv5bnZk",
+                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4+mc26.3.jar",
+                    "id": "Lal8mJGR",
                     "parent_id": "gvQqBUqZ",
                     "hashes": {
-                        "sha512": "2ca92fb530135d2baddf0ba4cc4f93976234876a38c4aa02b487b2552400f005afcfbeebf5373fb4396fe2020537a42d7597b8da5a52b904355ef51d5fef07ad",
-                        "sha1": "2d3afe9d43bb2549e23479d8d93e644ff366bebf"
+                        "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85",
+                        "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827"
                     },
                     "required_dependencies": [],
-                    "size": 919892,
-                    "date_published": "2026-10-28T22:31:14.497352Z"
+                    "size": 921530,
+                    "date_published": "2026-11-19T17:19:43.055881Z"
                 }
             ]
         },
@@ -921,7 +921,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modmenu-21.0.0.jar",
+                    "file_name": "modmenu-21.0.1.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -930,19 +930,19 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/kyy7dbrZ/modmenu-21.0.0.jar",
-                    "id": "kyy7dbrZ",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/xckkBHD5/modmenu-21.0.1.jar",
+                    "id": "xckkBHD5",
                     "parent_id": "mOgUt4GM",
                     "hashes": {
-                        "sha512": "588c0c557963f4778572ee81bfafc190b332c26d5926c5fe7e3e1614dcf8e14f58e3bc80a97694521dd05907e9753a7c8575048ea769e4dbf40a3db74a4e2606",
-                        "sha1": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8"
+                        "sha512": "d00d52d5342728da13a6237f76c50fc5fd1c62d8112ae4e07726bbc64d2019a76130d6b2968765df81c6499225588eacee6681eebc13c0ada3cad91fc8ab2984",
+                        "sha1": "884ab621735264187ccbfc87017cf55bb54d47ee"
                     },
                     "required_dependencies": [
-                        "eXts2L7r",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "eXts2L7r"
                     ],
-                    "size": 856779,
-                    "date_published": "2026-09-23T21:31:03.843943Z"
+                    "size": 862761,
+                    "date_published": "2026-11-12T11:08:13.487894Z"
                 }
             ]
         },
@@ -965,7 +965,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "moreculling-fabric-26.3-1.9.1.jar",
+                    "file_name": "moreculling-fabric-26.3-1.9.2.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -974,18 +974,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/51shyZVL/versions/5jIORlSK/moreculling-fabric-26.3-1.9.1.jar",
-                    "id": "5jIORlSK",
+                    "url": "https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar",
+                    "id": "loquqFkT",
                     "parent_id": "51shyZVL",
                     "hashes": {
-                        "sha512": "93ae8cfe7b07391ca2966a86a60798fe7f37c2092545ed52a74d01a405b66cc5ecb236e303dc5c966a5d1ac20480e88c4f35b1d7b75a31c790a32bf58551a909",
-                        "sha1": "2c768b910eb1cb3fcb880bcacc7dbf9c0678ce06"
+                        "sha512": "af1671ac30eee64bed3ef5eb874e71944ad6c41a084119d8416954bfedd969cfc2a10ae5760054e2f99ff3ad0fd57751f5248b046a20c3d71e49c7edcc03ca8a",
+                        "sha1": "4acecf7b1414950c6eb853a8ff2820a7eb2b0069"
                     },
                     "required_dependencies": [
                         "9s6osm5g"
                     ],
-                    "size": 297173,
-                    "date_published": "2026-11-01T19:48:17.048035Z"
+                    "size": 297119,
+                    "date_published": "2026-11-08T16:15:41.985761Z"
                 }
             ]
         },
@@ -1005,7 +1005,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "rsls-1.4.0.jar",
+                    "file_name": "rsls-1.4.1.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -1013,16 +1013,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/2sa9UZP2/rsls-1.4.0.jar",
-                    "id": "2sa9UZP2",
+                    "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/J12JO5WB/rsls-1.4.1.jar",
+                    "id": "J12JO5WB",
                     "parent_id": "SKW62Pht",
                     "hashes": {
-                        "sha512": "f04fcfd29d52de8a60f5f24849ec90f32b97d6c8bc70ca37110ed5a8325976ef3b91b971653e169e1ad6bc2372dc08326e807d76ddb337430275c796961ed888",
-                        "sha1": "60a95072fa946fa23eec1927b8370593e89d1fd8"
+                        "sha512": "52b1ad222773f5b95389aa26975517f699333e341ca7982be938e5fca215a9ad69dc1a9cf01b60afb69afe45485734e7d524caa813bbf0ed966c59c6655c81be",
+                        "sha1": "dca6a82c641c4f03d4ec64b453fc730c8cde4315"
                     },
                     "required_dependencies": [],
-                    "size": 51298,
-                    "date_published": "2026-09-28T08:56:13.485799Z"
+                    "size": 51739,
+                    "date_published": "2026-11-19T05:48:34.277431Z"
                 }
             ]
         },
@@ -1079,7 +1079,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.6-all.jar",
+                    "file_name": "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -1087,16 +1087,16 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/g4eqNSKd/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.6-all.jar",
-                    "id": "g4eqNSKd",
+                    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Rk0njkTn/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
+                    "id": "Rk0njkTn",
                     "parent_id": "Ps1zyz6x",
                     "hashes": {
-                        "sha512": "ded5a939fb20ab81c1f33b147ca9b98050773dbb28dff16df939c7d567b626809522994ec8dbfb99e7f498dc6a4e62f25e141a87d18efb43f73fc5ad1569ccc9",
-                        "sha1": "d51dcbe901452a1cb378139ca351009254e7ab0d"
+                        "sha512": "22a176c9ef8b939b5692fb820e7b2f051fe8d35be3799aa27f352ffb24e3320db1463bcf5dce970d0e8a0d3cf09b7cf200b78476fb81556cb6c35f157bc616af",
+                        "sha1": "b8e4e39123d40cb68cf1184aa14c0661da7c98a5"
                     },
                     "required_dependencies": [],
-                    "size": 193021,
-                    "date_published": "2026-09-16T13:41:48.559727Z"
+                    "size": 192490,
+                    "date_published": "2026-11-27T12:06:39.366059Z"
                 }
             ]
         },
@@ -1159,7 +1159,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-fabric-0.9.3-beta.3+mc26.3.jar",
+                    "file_name": "sodium-fabric-0.9.4-beta.2+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -1167,16 +1167,16 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/aFVpk3tG/sodium-fabric-0.9.3-beta.3+mc26.3.jar",
-                    "id": "aFVpk3tG",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/B2hHu7Uv/sodium-fabric-0.9.4-beta.2+mc26.3.jar",
+                    "id": "B2hHu7Uv",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "c5ae8fc39fb36ee2e4b74fd8dae712b334052ccf6be7908d9b79233d9a772a070d9296f1bb439e79d0863a298a9684e94ae18e3d45174b8ec779b1f63b7ca964",
-                        "sha1": "1dc84ee484a14dec042fb771843c28ea48cac508"
+                        "sha512": "cddda6106e8bffe38497b8da399d21f5d698e339a4485bc80147ccd94db74eb711106ee82e2483947d3343c835597f20d58088433fffc98acc15ce6b6beb3ad7",
+                        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81"
                     },
                     "required_dependencies": [],
-                    "size": 1913009,
-                    "date_published": "2026-11-07T02:07:28.269034Z"
+                    "size": 1917754,
+                    "date_published": "2026-11-24T21:29:14.594070Z"
                 }
             ]
         },
@@ -1205,7 +1205,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-extra-fabric-0.9.6-beta.2+mc26.3.jar",
+                    "file_name": "sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -1213,18 +1213,18 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/d2cvejhx/sodium-extra-fabric-0.9.6-beta.2+mc26.3.jar",
-                    "id": "d2cvejhx",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/9bFF8JOV/sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
+                    "id": "9bFF8JOV",
                     "parent_id": "PtjYWJkn",
                     "hashes": {
-                        "sha512": "0581abb6d1b5dd042f97e05bba262242a2ed211832ea17415b762ec191e5d21093ca3770c2a2a18b45ba850dd458023480692618c1164074a7a80a8063d4d36d",
-                        "sha1": "39c380ba71723d9d4303fd1a4c7354aa39f8268e"
+                        "sha512": "4e30a617603c9ca321f1913d7658890ab6096fd034777be2a4c7ab5c26fc9c4b2f6a7601dbc283b05a88f6484a694fd88a11c0360c220410bbb625a0034ec053",
+                        "sha1": "36559611e726a886aa4391c922cbc609d0935bdd"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 481980,
-                    "date_published": "2026-11-08T03:24:43.270786Z"
+                    "size": 483062,
+                    "date_published": "2026-11-24T23:46:29.988914Z"
                 }
             ]
         },
@@ -1248,7 +1248,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "structure_layout_optimizer-1.1.4+26.3-fabric.jar",
+                    "file_name": "structure_layout_optimizer-1.1.5+26.3-fabric.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -1256,19 +1256,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/crWm7jXS/structure_layout_optimizer-1.1.4+26.3-fabric.jar",
-                    "id": "crWm7jXS",
+                    "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/TNDMLvM0/structure_layout_optimizer-1.1.5+26.3-fabric.jar",
+                    "id": "TNDMLvM0",
                     "parent_id": "ayPU0OHc",
                     "hashes": {
-                        "sha512": "41294726277c99dd6b27fe04ec77ed360349652d1390b6efa00cf255f8230e26c130a6e297b2f23464cf4bd4be9a14d7032a317fada18bae74146955d4ac9caa",
-                        "sha1": "ce6a03a927297a5441dfa239bf2d6d804931530a"
+                        "sha512": "e7a10a7558061aa42dd34543d4278eb9d8dceb08e86d23a369fbc37cae0bfa0e234ef2d195a699b446d1f0373dad2ba013e0986d8e9d43daaa53035ca5350400",
+                        "sha1": "281bb7a953fe41c5ed06380e75da98409ce27f90"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "M1953qlQ"
+                        "M1953qlQ",
+                        "P7dR8mSH"
                     ],
-                    "size": 69717,
-                    "date_published": "2026-09-16T01:17:40.733568Z"
+                    "size": 103483,
+                    "date_published": "2026-11-14T22:22:57.458244Z"
                 }
             ]
         },
@@ -1288,7 +1288,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "tcdcommons-5.8.0+fn-26.3.jar",
+                    "file_name": "tcdcommons-5.9.1+fn-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -1297,16 +1297,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Eldc1g37/versions/GVSkIJY4/tcdcommons-5.8.0+fn-26.3.jar",
-                    "id": "GVSkIJY4",
+                    "url": "https://cdn.modrinth.com/data/Eldc1g37/versions/gXEcThmZ/tcdcommons-5.9.1+fn-26.3.jar",
+                    "id": "gXEcThmZ",
                     "parent_id": "Eldc1g37",
                     "hashes": {
-                        "sha512": "adc5b07d91700fe27d2b3c7a482e2fed968705ccf1af69bfecb37895265872740f0766d340549e4f92ff6a75143ec9a621cba64d4a81a31e0e041a73fe37fd81",
-                        "sha1": "b9fde00565d227faba6d6b00aff70e37fa695dc6"
+                        "sha512": "cbbdf096305acbbba2072b4ef15cb31925f221f84339af779a82c482c2cf433be2a495e3fc3061d5f3e1094542551d4e07ebf2a723b61f4778f88107d3e7aeab",
+                        "sha1": "38504afeaeac919e015edb549dca379b4d65a457"
                     },
                     "required_dependencies": [],
-                    "size": 510530,
-                    "date_published": "2026-10-24T14:46:29.759083Z"
+                    "size": 525668,
+                    "date_published": "2026-11-21T16:35:00.691693Z"
                 }
             ]
         },
